@@ -23,6 +23,12 @@ nav_order: 1
 
 <p style="font-size:0.9rem; color:var(--global-text-color-light,#828282); margin:0.3rem 0 1.5rem 0;"><strong>Abstract.</strong> A large literature has examined the “rise of the state” in early modern Europe, focusing on the increase in the capacity of states due to war. However, state institutions were increasing not only in size but also in their <em>quality</em>, through the creation of “modern” or “Weberian” bureaucracies. To illustrate these distinct processes, our project examines the state in early modern Britain, often cited as the ideal type of a bureaucratic transformation. We use an original dataset of every central government employee in Britain between 1660 and 1860, capturing not just their numbers but four measures of bureaucratic rationalization: functional specialization, remuneration through salaries rather than user fees, higher salaries and increased time in office. Consistent with the existing literature, we find that war is associated with an increase in the size of the bureaucracy, though quality does not change. Quality improvements are associated with periods that combined close political competition and fiscal pressure. The results suggest that while military pressure can expand bureaucracies, their reform is a political project.</p>
 
+## Research in Progress
+
+**“Italian Municipal Electoral Platforms: The First Comprehensive Repository”** (with Tiziana Caponio, Eliska Drapalova, Robin Piazzo, and Fabio Torreggiani)
+
+<p style="font-size:0.9rem; color:var(--global-text-color-light,#828282); margin:0.3rem 0 1.5rem 0;">We are building this repository as part of <a href="https://www.mind-the-nexus.eu/">Mind-the-NEXUS</a>, a project funded by an ERC Advanced Grant. Our goal is to collect the platforms of all mayoral candidates in Italy across multiple election cycles, including independents with no national party affiliation. Researchers will be able to compare how candidates address migration and asylum across municipalities and trace how these debates change from one election to the next. The repository will also serve as a shared resource for studying local political competition, representation, and electoral accountability.</p>
+
 ## Presentations
 
 **“Extremism Is Self-Undermining, but Populism Is Not.”**
